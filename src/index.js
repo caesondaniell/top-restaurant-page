@@ -1,3 +1,4 @@
 import "./styles.css";
+import loadHome from "./page-land.js";
 
-console.log("You did it!");
+loadHome();
