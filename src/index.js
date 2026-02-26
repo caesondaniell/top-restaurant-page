@@ -1,3 +1,3 @@
 import "./styles.css";
 
-alert("You did it!");
+console.log("You did it!");
