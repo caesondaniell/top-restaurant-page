@@ -46,7 +46,7 @@ button {
     padding: 2rem;
 }
 
-.content-text {
+.content-card {
     padding: 1em;
     max-width: 75ch;
     font-size: 1.5rem;
@@ -56,4 +56,14 @@ button {
     border-radius: 5px;
     background-color: rgba(64 41 31 / 0.8);
     box-shadow: 0 0 3rem rgba(250 236 185);
+}
+
+.attribution {
+    margin: 1rem;
+    color: #fefefe;
+    font-style: italic;
+}
+
+.attribution > a {
+    color: rgba(193 175 158);
 }
