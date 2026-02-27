@@ -55,6 +55,6 @@ export default function() {
         card.appendChild(choice);
         card.appendChild(description);
         card.appendChild(price);
-        utility.content.appendChild(card);
+        cardWrapper.appendChild(card);
     });
 }
